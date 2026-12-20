@@ -1,0 +1,11 @@
+{
+    "books": [
+        {
+            "id": "23",
+            "title": "motivation",
+            "author": "john",
+            "available": true
+        }
+    ],
+    "issued_books": []
+}
